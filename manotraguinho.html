@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mano Trago</title>
+<style>
+body{margin:0;height:100vh;overflow:hidden;background:#ffc8dd;color:#590d22;font-family:sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.c{font-size:80px;animation:b 1s infinite}
+@keyframes b{50%{transform:scale(1.2)}}
+button{font-size:20px;font-weight:bold;padding:12px 30px;margin:10px;background:#ffb3c1;color:#590d22;border:3px outset #fff0f5;border-radius:6px}
+</style>
+</head>
+<body>
+<div class="c">&#10084;</div>
+<h1 id="q">Você é viado mano traguinho??</h1>
+<div id="b">
+<button id="sim">Sim</button>
+<button id="nao">N&atilde;o</button>
+</div>
+<script>
+const nao=document.getElementById("nao");
+function foge(e){
+e.preventDefault();
+nao.style.position="fixed";
+nao.style.left=Math.random()*(innerWidth-130)+"px";
+nao.style.top=Math.random()*(innerHeight-70)+"px";
+}
+nao.onpointerdown=foge;
+nao.onpointerenter=foge;
+nao.onclick=foge;
+document.getElementById("sim").onclick=()=>{
+document.getElementById("q").textContent="Eu sabia! Seu baitolaaa.";
+document.getElementById("b").remove();
+};
+</script>
+</body>
+</html>
